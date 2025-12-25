@@ -1,0 +1,48 @@
+body{
+    margin:0;
+    padding:0;
+    
+}
+.card-container{
+
+    background-color: rgb(146, 94, 120);
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width:100vw;
+    height:100vh
+}
+#card1{
+    position:absolute;
+    z-index:2;
+    transform-origin: 0;
+    transition:2s;
+}
+
+#card2{
+    background-color: rgb(220, 214, 247);
+    position:absolute;
+    z-index:1;
+}
+.image{
+    width:400px;
+    height:400px;
+    
+
+}
+h1{
+    color: #9CC5A1
+}
+p{
+    color:#216869;
+    border-color: black;
+}
+
+.open-card{
+    transform:rotateY(90deg);
+    transform-origin: 0;
+    transition:2s;
+}
+
